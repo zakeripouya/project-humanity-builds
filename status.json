@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:52:01Z",
+ "updated": "2026-12-31T18:12:36Z",
  "records": 100,
  "openings": 150,
  "triage": 36,
@@ -9,9 +9,9 @@
  "sources_unread": 34,
  "in_progress": [
   {
-   "title": "Olfaction decoding: predict smell from structure",
+   "title": "Olfaction: odour activity cliffs",
    "output": "proof",
-   "stage": "scoping",
+   "stage": "prior art done, claim narrowed",
    "gates_passed": 1
   }
  ]
