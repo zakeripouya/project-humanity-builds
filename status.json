@@ -1,0 +1,18 @@
+{
+ "updated": "2026-12-31T09:52:01Z",
+ "records": 100,
+ "openings": 150,
+ "triage": 36,
+ "no_budget": 30,
+ "anomalies": 23,
+ "unlocks": 83,
+ "sources_unread": 34,
+ "in_progress": [
+  {
+   "title": "Olfaction decoding: predict smell from structure",
+   "output": "proof",
+   "stage": "scoping",
+   "gates_passed": 1
+  }
+ ]
+}
