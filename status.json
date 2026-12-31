@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:25:25Z",
+ "updated": "2026-12-31T23:57:24Z",
  "records": 100,
  "openings": 150,
  "triage": 36,
@@ -11,7 +11,7 @@
   {
    "title": "Olfaction: odour activity cliffs",
    "output": "proof",
-   "stage": "cliff set built and audited, P3 passed",
+   "stage": "benchmark verified; P1 inconclusive on the floor model",
    "gates_passed": 2
   }
  ]
