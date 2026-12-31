@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Humanity</title>
+<meta name="description" content="Open hardware and open papers: world records and unmet needs across STEM.">
+<style>
+  :root {
+    --bg: #fbfaf8; --fg: #1a1a18; --muted: #5c5a54; --rule: #e0ddd6; --accent: #8a5a2b;
+  }
+  :root:not([data-theme="light"]) { }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15150f; --fg: #eceade; --muted: #a09c8d; --rule: #2e2d24; --accent: #d79b5c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #15150f; --fg: #eceade; --muted: #a09c8d; --rule: #2e2d24; --accent: #d79b5c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.65 ui-serif, Georgia, "Times New Roman", serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 4rem 16px 6rem; }
+  h1 { font-size: clamp(2rem, 7vw, 3.1rem); line-height: 1.08; margin: 0 0 .6rem; letter-spacing: -.02em; }
+  .lede { font-size: 1.15rem; color: var(--muted); margin: 0 0 3rem; }
+  h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .09em;
+       font-family: ui-sans-serif, system-ui, sans-serif; margin: 3rem 0 .9rem;
+       padding-bottom: .5rem; border-bottom: 1px solid var(--rule); }
+  p { margin: 0 0 1.1rem; }
+  a { color: var(--accent); }
+  .cards { display: grid; gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
+  .card { background: var(--bg); padding: 1.1rem 1.2rem; }
+  .card h3 { margin: 0 0 .3rem; font-size: 1rem;
+             font-family: ui-sans-serif, system-ui, sans-serif; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  .empty { border: 1px dashed var(--rule); padding: 2rem 1.2rem; text-align: center;
+           color: var(--muted); font-size: .95rem; }
+  footer { margin-top: 4rem; padding-top: 1.2rem; border-top: 1px solid var(--rule);
+           color: var(--muted); font-size: .9rem;
+           font-family: ui-sans-serif, system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Project Humanity</h1>
+  <p class="lede">Finding world records to beat and unmet needs to solve across
+  every field of STEM — then designing the builds, proving the mathematics, and
+  giving the results away.</p>
+
+  <h2>The idea</h2>
+  <p>A world record is a measurable target with a published number to beat, which
+  makes it a useful forcing function for engineering. Many of those targets sit
+  next to a real human need: a blood test that works without mains power, a brain
+  scan at a twentieth of the cost, a radio link that reaches a village.</p>
+  <p>The research, the mathematics and the papers are done in private. What comes
+  out the far end is released here under an open hardware licence, so that anyone
+  who needs one of these things can build it.</p>
+
+  <h2>Released builds</h2>
+  <div class="empty">Nothing released yet. The first releases will appear here
+  with their designs, their mathematics and their papers.</div>
+
+  <h2>Licensing</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Hardware — CERN-OHL-S-2.0</h3>
+      <p>Build it, sell it, change it. Keep the notices, mark your changes, and
+      release them and the complete source under the same licence.</p>
+    </div>
+    <div class="card">
+      <h3>Papers — CC BY 4.0</h3>
+      <p>Use them anywhere, including commercially. Credit the author.</p>
+    </div>
+  </div>
+  <p style="margin-top:1.1rem">The reciprocal licence is deliberate: a permissive
+  one would let a company close a design and sell it without giving anything
+  back.</p>
+
+  <h2>Working together</h2>
+  <p>Much of this needs lab validation that a laptop cannot provide. If you run a
+  lab, a workshop, or a clinic and something here is in your field, that is the
+  most useful thing you could offer.</p>
+  <p><a href="https://github.com/zakeripouya/project-humanity-builds/issues">Open
+  an issue</a> to get in touch.</p>
+
+  <footer>
+    Designs are research, not certified products, and nothing here is medical
+    advice or a medical device. Read each build's safety notes.
+  </footer>
+</div>
+</body>
+</html>
