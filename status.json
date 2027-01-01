@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:57:24Z",
+ "updated": "2027-01-01T01:02:19Z",
  "records": 100,
  "openings": 150,
  "triage": 36,
@@ -11,7 +11,7 @@
   {
    "title": "Olfaction: odour activity cliffs",
    "output": "proof",
-   "stage": "benchmark verified; P1 inconclusive on the floor model",
+   "stage": "paper drafted, 7 pages with figures",
    "gates_passed": 2
   }
  ]
