@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:04:03Z",
+ "updated": "2027-01-01T02:20:30Z",
  "records": 100,
  "openings": 150,
  "triage": 36,
@@ -11,7 +11,7 @@
   {
    "title": "Olfaction: odour activity cliffs",
    "output": "proof",
-   "stage": "paper hardened; deeper novelty search done, no benchmark found",
+   "stage": "two papers drafted: constitutional cliffs, and the stereochemical blind spot",
    "gates_passed": 2
   }
  ]
